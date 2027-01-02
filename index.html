@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بینەر — Biner | ئەپی فیلم و زنجیرە بۆ مۆبایل، کۆمپیوتەر و تیڤی</title>
+  <meta name="description" content="بینەر (Biner) ئەپێکی مۆدێرن و خێرایە بۆ گەڕان و دۆزینەوەی فیلم، زنجیرە و ئەنیمی لەسەر ئەندرۆید، ویندۆز و سمارت تیڤی. بێبەرامبەر و بێ ڕیکلام." />
+  <meta name="theme-color" content="#070709" />
+
+  <!-- Fonts: Vazirmatn (best modern Kurdish Sorani RTL font) + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B0B0F'/%3E%3Cpath d='M18 14h16c7 0 12 4 12 10 0 4-2 7-6 8 5 1 8 5 8 10 0 7-6 12-14 12H18V14zm9 15h6c3 0 5-2 5-4s-2-4-5-4h-6v8zm0 18h7c3.5 0 5.5-2 5.5-4.5S37.5 38 34 38h-7v9z' fill='%23F5C518'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css?v=2" />
+</head>
+<body>
+  <!-- Ambient Background Glow -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="34" height="34">
+            <rect width="64" height="64" rx="16" fill="#101016" stroke="currentColor" stroke-width="2.5" stroke-opacity="0.35"/>
+            <path d="M19 15h15c6.8 0 11.5 3.6 11.5 9.4 0 3.7-2 6.5-5.6 7.7 4.7 1.2 7.6 4.7 7.6 9.6 0 6.8-5.5 11.3-13.2 11.3H19V15zm8.6 14.3h5.6c2.7 0 4.5-1.5 4.5-3.8s-1.8-3.8-4.5-3.8h-5.6v7.6zm0 16.8h6.4c3.2 0 5.1-1.6 5.1-4.3 0-2.6-1.9-4.2-5.1-4.2h-6.4v8.5z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>بینەر</strong>
+          <span class="brand-en">BINER</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="ناڤیگەیشنی سەرەکی">
+        <a href="#features">تایبەتمەندییەکان</a>
+        <a href="#download">داگرتن</a>
+        <a href="#telegram">تێلیگرام</a>
+        <a href="#faq">پرسیارە باوەکان</a>
+        <a href="#legal">یاسایی و DMCA</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://t.me/biner_akar1881" target="_blank" rel="noopener" class="btn btn-glass btn-sm telegram-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          <span>تێلیگرام</span>
+        </a>
+        <a href="#download" class="btn btn-primary btn-sm">داگرتن</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="pill-badge">
+            <span class="pulse-dot"></span>
+            <span id="live-version-badge">وەشانی بێتا بەردەستە • بێبەرامبەر</span>
+          </div>
+
+          <h1 class="hero-title">
+            جیهانی <span class="accent-text">سینەما و زنجیرە</span>،
+            لە یەک ئەپی ناوازەدا
+          </h1>
+
+          <p class="hero-subtitle">
+            <strong>بینەر (Biner)</strong> ئەپێکی مۆدێرن، خێرا و بێ ڕیکلامە بۆ گەڕان و دۆزینەوەی فیلم، زنجیرە، ئەنیمی و ئەکتەرەکان لەسەر <strong>مۆبایل (Android)</strong>، <strong>کۆمپیوتەر (Windows)</strong> و <strong>سمارت تیڤی</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#download" id="hero-primary-dl" class="btn btn-primary btn-lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              <span id="hero-dl-label">داگرتنی بێبەرامبەر</span>
+            </a>
+            <a href="https://t.me/biner_akar1881" target="_blank" rel="noopener" class="btn btn-glass btn-lg telegram-link">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+              <span>جۆینی کەناڵی تێلیگرام بە</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>٣ پلاتفۆرم</strong>
+              <span>مۆبایل • کۆمپیوتەر • تیڤی</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>٤٠ ڕەنگ</strong>
+              <span>دیزاینی Liquid Glass</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong>١٠٠٪ بێبەرامبەر</strong>
+              <span>بێ ڕیکلام و بێ تۆمارکردن</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Real App Screenshots Showcase -->
+        <div class="hero-visual">
+          <div class="showcase-card glass-card">
+            <div class="showcase-stage" id="showcase-stage">
+              <img src="screenshots/home.jpg" alt="لاپەڕەی سەرەکی ئەپی بینەر" class="showcase-img active" data-index="0" />
+              <img src="screenshots/movies.jpg" alt="بەشی فیلمەکان لە بینەر" class="showcase-img" data-index="1" loading="lazy" />
+              <img src="screenshots/tvshows.jpg" alt="بەشی زنجیرەکان لە بینەر" class="showcase-img" data-index="2" loading="lazy" />
+              <img src="screenshots/anime.jpg" alt="بەشی ئەنیمی لە بینەر" class="showcase-img" data-index="3" loading="lazy" />
+            </div>
+            <div class="showcase-tabs" role="tablist" aria-label="دیمەنەکانی ئەپی بینەر">
+              <button class="showcase-tab active" data-index="0" role="tab" aria-selected="true">سەرەکی</button>
+              <button class="showcase-tab" data-index="1" role="tab" aria-selected="false">فیلمەکان</button>
+              <button class="showcase-tab" data-index="2" role="tab" aria-selected="false">زنجیرەکان</button>
+              <button class="showcase-tab" data-index="3" role="tab" aria-selected="false">ئەنیمی</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">تایبەتمەندییەکان</span>
+          <h2>بۆچی <span class="accent-text">بینەر</span> هەڵبژێریت؟</h2>
+          <p>هەموو شتێک کە پێویستتە بۆ دۆزینەوەی فیلم و زنجیرە، بە دیزاینێکی نایاب و ئەزموونێکی خێرا.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card glass-card">
+            <div class="feature-icon">📱</div>
+            <h3>یەک ئەپ بۆ هەموو ئامێرەکان</h3>
+            <p>بە تەواوی گونجاوە بۆ مۆبایلی ئەندرۆید، کۆمپیوتەری ویندۆز (بە پشتگیری Fullscreen بە Alt+Enter) و سمارت تیڤی.</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon">🎨</div>
+            <h3>٤٠ ڕەنگی جیاواز + ئایکۆنی گۆڕاو</h3>
+            <p>بە ئارەزووی خۆت ڕەنگی هەموو ئەپەکە و تەنانەت ئایکۆنی ئەپەکەش لەسەر مۆبایل و کۆمپیوتەر بگۆڕە.</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon">🏆</div>
+            <h3>تۆپ ٢٥٠ی IMDb و لیستە فەرمییەکان</h3>
+            <p>لیستی تەواوی ٢٥٠ باشترین فیلمی مێژوو و هەموو زنجیرە فیلمە گەورەکان (Marvel, Star Wars, Harry Potter...) بە ڕیزبەندی مێژوویی.</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon">⚡</div>
+            <h3>نوێکردنەوەی خۆکار (Auto-Update)</h3>
+            <p>هەر کاتێک وەشانێکی نوێ بڵاو ببێتەوە، ئەپەکە خۆی ئاگادارت دەکاتەوە و بە یەک کرتە نوێ دەبێتەوە.</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon">🎭</div>
+            <h3>لاپەڕەی تەواوی ئەکتەرەکان</h3>
+            <p>بینینی تەواوی کارەکانی هەر ئەکتەرێک، بایۆگرافی، و بەشی تایبەتی هاوکارە هەمیشەییەکان (Frequent Collaborators).</p>
+          </article>
+
+          <article class="feature-card glass-card">
+            <div class="feature-icon">🔍</div>
+            <h3>فلتەری پێشکەوتوو و گەڕانی خێرا</h3>
+            <p>گەڕان بەدوای فیلم، زنجیرە، ئەنیمی، بۆڵیوود، کەی-دراما و ئەکتەرەکان بە خێراییەکی بێوێنە و بێ هیچ ڕیکلامێک.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">داگرتنی فەرمی</span>
+          <h2>ئێستا <span class="accent-text">بینەر</span> دابگرە</h2>
+          <p id="release-meta-text">نوێترین وەشانی بێتا ڕاستەوخۆ لە سێرڤەری فەرمی GitHub Releases.</p>
+        </div>
+
+        <div class="download-grid">
+          <!-- Android Card -->
+          <div class="download-card glass-card">
+            <div class="platform-header">
+              <div class="platform-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.48l1.84-3.18c.16-.31.04-.69-.26-.85a.637.637 0 0 0-.83.22l-1.88 3.24a11.463 11.463 0 0 0-8.94 0L5.65 5.67a.643.643 0 0 0-.87-.2c-.28.18-.37.54-.22.83L6.4 9.48A10.78 10.78 0 0 0 1 18h22a10.78 10.78 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
+              </div>
+              <div>
+                <h3>Android &amp; Android TV</h3>
+                <span class="platform-sub">فایلی APK • ئەندرۆید ٦.٠ و سەرووتر</span>
+              </div>
+            </div>
+            <p class="platform-desc">گونجاوە بۆ هەموو مۆبایلەکانی ئەندرۆید، تابلێت، Android TV و Google TV.</p>
+            <div class="dl-stat" id="dl-count-android"></div>
+            <a id="dl-android" href="https://github.com/Akar1881/Biner-Releases/releases/tag/beta-test" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+              داگرتن بۆ ئەندرۆید (APK)
+            </a>
+          </div>
+
+          <!-- Windows Card -->
+          <div class="download-card glass-card">
+            <div class="platform-header">
+              <div class="platform-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.55L10.35 4.5v7.1H3V5.55zm0 12.9l7.35 1.05v-7.1H3v6.05zm8.25 1.18L21 21v-8.6h-9.75v7.23zm0-15.26V11.6H21V3l-9.75 1.37z"/></svg>
+              </div>
+              <div>
+                <h3>Windows PC</h3>
+                <span class="platform-sub">ئینستۆڵەری فەرمی (Setup.exe) • ویندۆز ١٠ / ١١</span>
+              </div>
+            </div>
+            <p class="platform-desc">دیزاینی تایبەتی کۆمپیوتەر بە پشتگیری Fullscreen (Alt + Enter) و نوێکردنەوەی خۆکار.</p>
+            <div class="dl-stat" id="dl-count-windows"></div>
+            <a id="dl-windows" href="https://github.com/Akar1881/Biner-Releases/releases/tag/beta-test" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+              داگرتن بۆ ویندۆز (Setup.exe)
+            </a>
+          </div>
+        </div>
+
+        <div class="releases-footnote">
+          <a href="https://github.com/Akar1881/Biner-Releases/releases" target="_blank" rel="noopener">
+            بینینی هەموو وەشانەکان لە GitHub Releases ←
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Telegram Community Banner -->
+    <section id="telegram" class="section">
+      <div class="container">
+        <div class="telegram-banner glass-card">
+          <div class="telegram-content">
+            <span class="section-kicker">کۆمەڵگای بینەر</span>
+            <h2>لە <span class="accent-text">کەناڵی تێلیگرام</span> لەگەڵمان بە!</h2>
+            <p>
+              هەموو هەواڵە نوێیەکان، وەشانە بێتاکان، تایبەتمەندییە تازەکان و گۆڕانکارییەکانی ئەپی بینەر ڕۆژانە بە چالاکی لە کەناڵی تێلیگرام بڵاودەکرێنەوە.
+            </p>
+          </div>
+          <div class="telegram-action">
+            <a href="https://t.me/biner_akar1881" target="_blank" rel="noopener" class="btn btn-primary btn-lg telegram-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+              <span>چوونە ناو کەناڵی تێلیگرام</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <span class="section-kicker">پرسیارە باوەکان</span>
+          <h2>وەڵامی <span class="accent-text">پرسیارەکانت</span></h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item glass-card" open>
+            <summary>ئایا ئەپی بینەر بە تەواوی بێبەرامبەرە؟</summary>
+            <p>بەڵێ، بینەر ١٠٠٪ بێبەرامبەرە، هیچ ڕیکلامێکی تێدا نییە و پێویستی بە دروستکردنی هەژمار (ئەکاونت) نییە.</p>
+          </details>
+
+          <details class="faq-item glass-card">
+            <summary>ئایا بینەر هیچ فیلم یان فایلێک لەسەر سێرڤەری خۆی هەڵدەگرێت؟</summary>
+            <p>نەخێر! بینەر تەنها ڕووکارێکی زانیاری و میدیایە و هیچ فایلێکی ڤیدیۆیی یان مافی چاپکراو لەسەر سێرڤەرەکانی خۆی هەڵناگرێت (Zero-Hosting). هەموو زانیاری و پۆستەرەکان لە ڕێگەی API گشتی لایەنی سێیەمەوە پیشان دەدرێن.</p>
+          </details>
+
+          <details class="faq-item glass-card">
+            <summary>چۆن ئەپەکە نوێ بکەمەوە کاتێک وەشانی نوێ دێت؟</summary>
+            <p>بینەر سیستەمی نوێکردنەوەی خۆکاری (Auto-Update) تێدایە. لە ناو ئەپەکەدا خۆی ئاگادارت دەکاتەوە و ڕاستەوخۆ وەشانی نوێ دادەگرێت و دایدەمەزرێنێت، هەروەها هەمیشە دەتوانیت لەم ماڵپەڕەوە دایبگریت.</p>
+          </details>
+
+          <details class="faq-item glass-card">
+            <summary>بۆچی لە کاتی دامەزراندن لە ویندۆز یان ئەندرۆید ئاگادارکردنەوە پیشان دەدات؟</summary>
+            <p>لەبەرئەوەی ئەپەکە لە قۆناغی بێتادایە و ڕاستەوخۆ لە ڕێگەی GitHub Releases بڵاودەکرێتەوە (نەک Play Store یان Microsoft Store)، سیستەمەکە ئاگادارکردنەوەیەکی ئاسایی پیشان دەدات. دەتوانیت بە دڵنیاییەوە <strong>Install Anyway / Run Anyway</strong> دابگریت.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Legal, DMCA & Terms of Service Section -->
+    <section id="legal" class="section">
+      <div class="container">
+        <div class="legal-box glass-card">
+          <div class="legal-header">
+            <span class="section-kicker">ئاگاداری یاسایی • DMCA • مەرجەکانی بەکارهێنان</span>
+            <h2>سیاسەتی <span class="accent-text">بێ-هۆستینگ (Zero Hosting)</span> و DMCA</h2>
+          </div>
+
+          <div class="legal-grid">
+            <div class="legal-col">
+              <h3>🛡️ هیچ فایلێک لە لای ئێمە نییە</h3>
+              <p>
+                ئەپی <strong>بینەر (Biner)</strong> و ماڵپەڕی <strong>biner.space</strong> هیچ فایلێکی ڤیدیۆیی، فیلم، زنجیرە یان ناوەڕۆکێکی مافپارێزراو لەسەر سێرڤەرەکانی خۆیان هەڵناگرن، بارناکەن و پەخش ناکەن. هەموو زانیاری، پۆستەر و ناوەڕۆکەکان لە ڕێگەی سەرچاوە و API ـی لایەنی سێیەمەوە (وەک TheTVDB) پیشان دەدرێن.
+              </p>
+            </div>
+
+            <div class="legal-col">
+              <h3>⚖️ سیاسەتی DMCA (بۆ خاوەن مافەکان)</h3>
+              <p>
+                لەبەرئەوەی بینەر هیچ فایلێکی میدیایی لەسەر سێرڤەرەکانی خۆی هەڵناگرێت، هیچ دەسەڵاتێکی بەسەر ناوەڕۆکی لایەنی سێیەمدا نییە و هیچ داواکارییەکی DMCA لە دژی بینەر ناکەوێتە کار. هەر خاوەن مافێک کە کێشەی لەگەڵ فایلێکدا هەیە دەبێت ڕاستەوخۆ پەیوەندی بەو سێرڤەر یان لایەنی سێیەمەوە بکات کە فایلەکەی هەڵگرتووە.
+              </p>
+            </div>
+
+            <div class="legal-col">
+              <h3>📜 مەرجەکانی بەکارهێنان و نهێنیپارێزی</h3>
+              <p>
+                بەکارهێنانی بینەر بە بەرپرسیارێتی خۆتە و پێویستە ڕێز لە یاساکانی وڵاتەکەت بگریت. بینەر هیچ داتایەکی کەسی کۆناکاتەوە، شوێنپێی بەکارهێنەران هەڵناگرێت و هیچ هەژمارێک ناچاری ناکات.
+              </p>
+            </div>
+          </div>
+
+          <!-- English Legal Summary for International DMCA Compliance -->
+          <div class="legal-en" dir="ltr" lang="en">
+            <strong>DMCA &amp; Legal Disclaimer (English):</strong>
+            Biner (<code>biner.space</code>) is a media discovery and metadata client application. Biner does <strong>not</strong> host, store, upload, stream, or distribute any media files or copyrighted content on its own servers. All metadata, artwork, and external references are provided strictly by independent third-party services and public APIs (such as TheTVDB). Biner has no control over third-party content and assumes no liability for it. Any copyright or DMCA takedown inquiries must be directed to the respective third-party hosting providers. By using Biner, you agree to these Terms of Service and our zero-data-collection Privacy Policy.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>بینەر • Biner</strong>
+        <span>© <span id="year">2027</span> biner.space — هەموو مافێک پارێزراوە.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#features">تایبەتمەندییەکان</a>
+        <a href="#download">داگرتن</a>
+        <a href="#legal">DMCA و مەرجەکان</a>
+        <a href="https://t.me/biner_akar1881" target="_blank" rel="noopener" class="telegram-link">تێلیگرام</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js?v=3"></script>
+</body>
+</html>
